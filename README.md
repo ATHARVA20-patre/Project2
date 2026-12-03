@@ -1,4 +1,4 @@
 # New project
 
 This project was created from local system.
-created by Atharva Patre
+created by Atharva Patre.
